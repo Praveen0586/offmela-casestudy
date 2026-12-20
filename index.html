@@ -132,11 +132,21 @@ figcaption b{display:block;font-size:18px;color:var(--ink)}
 .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
 .big b{font-weight:800;font-size:clamp(50px,7.6vw,96px);line-height:1;letter-spacing:-.05em;display:block;color:var(--violet)}
 .big p{max-width:26ch;margin-top:8px}
-.ship{columns:2;column-gap:56px;padding:0;margin:52px 0 0;list-style:none}
-.ship li{break-inside:avoid;padding:13px 0;border-top:1px solid #C9BFF2;font-weight:500}
+.shipd .lead{color:#fff;font-size:clamp(18px,1.7vw,21px)}
+.shipd .big{margin-top:48px}
+.shipd .big b{color:#FF9A4D;letter-spacing:-.02em;font-size:clamp(60px,9.4vw,128px);white-space:nowrap}
+.shipd .big p{font-weight:600;font-size:18px;line-height:1.4;margin-top:12px}
+.give{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
+.give section{background:var(--violet);border-radius:22px;padding:28px 26px 14px}
+.give h3{font-size:25px;font-weight:800;line-height:1.15}
+.give section>p{margin-top:8px;font-size:16px;line-height:1.5}
+.give ul{list-style:none;margin:20px 0 0;padding:0}
+.give li{border-top:1px solid #8F70FF;padding:13px 0;font-weight:700;line-height:1.35}
+.end{background:var(--lilac)}
+.end .lead,.end .fine{color:#40366A}
 .fine{color:#CFC6F7;font-size:14px;margin-top:44px;max-width:70ch}
 
-@media(max-width:900px){.geo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.give{grid-template-columns:minmax(0,1fr)}.geo{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:800px){
  .hero .grid{grid-template-columns:minmax(0,1fr);gap:0}
  .copy{padding-bottom:0}
@@ -146,7 +156,6 @@ figcaption b{display:block;font-size:18px;color:var(--ink)}
  .desk .phone{justify-self:center}
  .probs{grid-template-columns:minmax(0,1fr)}
  .row{grid-template-columns:minmax(0,1fr)}
- .ship{columns:1}
 }
 @media(max-width:560px){.big,.map,.view{grid-template-columns:minmax(0,1fr)}.map svg{max-width:300px;margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -253,31 +262,23 @@ figcaption b{display:block;font-size:18px;color:var(--ink)}
   </div>
 </div></section>
 
-<section class="band" style="background:var(--lilac)"><div class="in">
+<section class="band dark shipd"><div class="in">
   <h2>What we delivered</h2>
+  <p class="lead">A complete product, not just screens: planned, built, tested and running on cloud we manage.</p>
   <div class="big">
     <div><b>2</b><p>Flutter apps: one for customers and merchants, one for admins</p></div>
     <div><b>77</b><p>automated tests passing across the two apps</p></div>
     <div><b>50 km</b><p>widest search, narrowed to 40, 30 or 20</p></div>
   </div>
-  <ul class="ship">
-    <li>System architecture and data model</li>
-    <li>Google sign-in with customer and merchant roles</li>
-    <li>Nearby offers by GPS or a chosen town</li>
-    <li>Search, categories, date and distance filters</li>
-    <li>Saved offers, and alerts from saved shops</li>
-    <li>Shop setup and a three-step offer form</li>
-    <li>Offer review with reasons and notifications</li>
-    <li>Home banner, limited to ten offers</li>
-    <li>Boost requests, confirmed by an admin</li>
-    <li>Policies, feedback and self-service account deletion</li>
-    <li>Development and production environments</li>
-    <li>Android release builds and Play Console guide</li>
-  </ul>
+  <div class="give">
+    <section><h3>Apps people can use</h3><p>Shoppers find an offer nearby. Shopkeepers publish one without help.</p><ul><li>Nearby offers by GPS or a chosen town</li><li>Search, categories, date and distance filters</li><li>Saved offers, and alerts from saved shops</li><li>Shop setup and a three-step offer form</li></ul></section>
+    <section><h3>Offers people can trust</h3><p>The client's team decides what goes live and what gets promoted.</p><ul><li>Offer review with reasons and notifications</li><li>Home banner, limited to ten offers</li><li>Boost requests, confirmed by an admin</li><li>Policies, feedback and account deletion</li></ul></section>
+    <section><h3>A base that holds up</h3><p>Architecture, testing and cloud, so the product is ready for release and for changes after it.</p><ul><li>System architecture and data model</li><li>Google sign-in with separate roles</li><li>Development and production environments</li><li>Android release builds and Play Console guide</li></ul></section>
+  </div>
 </div></section>
 </main>
 
-<footer class="band dark"><div class="in">
+<footer class="band end"><div class="in">
   <h2>Have an app idea that needs more than screens?</h2>
   <p class="lead">We take products from architecture to release: the apps, the testing and the cloud they run on.</p>
   <div class="btns">
